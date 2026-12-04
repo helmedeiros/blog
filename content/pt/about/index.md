@@ -1,45 +1,39 @@
 ---
-title: Sobre HélioMedeiros
+title: Sobre
 author: helio
 layout: page
-date: 2008-02-12T20:16:38+00:00
-embed:
-  - This is the default text
-seo_follow:
-  - 'false'
-seo_noindex:
-  - 'false'
-
+date: 2026-12-04
+description: "Helio Medeiros, engineering manager em Berlim. Hoje na GetYourGuide; antes, Omio e Thoughtworks."
 ---
-[<img class="aligncenter size-full wp-image-571" title="About Me" src="/uploads/2008/02/IMG_0379.jpg" alt="" width="750" height="250" srcset="/uploads/2008/02/IMG_0379.jpg 750w, /uploads/2008/02/IMG_0379-300x100.jpg 300w" sizes="(max-width: 750px) 100vw, 750px" />][1]
 
-<p class="snap_preview">
-  Sou <strong>Hélio Cabral Medeiros</strong>, desenvolvo software a alguns anos. Sou entusiasta por desenvolvimento ágil de software e os benefícios que ele nos porporciona em nossa constante jornada por mais tempo livre para aprender.
-</p>
+<img src="/img/about/helio.jpg" alt="Helio Medeiros" width="200" height="200" style="display:block; margin:0 auto 2em; border-radius:50%;" />
 
-<p class="snap_preview">
-  Sou consultor em desenvolvimento da <a title="
-toughtWorks" href="http://thoughtworks.com/" target="_blank">ThoughtWorks</a>,  geek, cinéfolo, músico nas horas vagas (últimamente nenhuma) e jogador de  video game(iniciante).
-</p>
+Sou **Helio Medeiros**, engineering manager morando em Berlim. Eu construo os sistemas por baixo das decisões de pricing, e os times que constroem esses sistemas.
 
-Tenho neste blog o objetivo de compartilhar o conhecimento em desenvolvimento de software adquirido, e de certa forma retribuir a todo o conhecimento doado pela comunidade, que nos permite aventurar por áreas desconhecidas, avançar em problemas comuns e muitas vezes dar boas gargalhadas com aqueles que só conhecemos a palavra escrita.
+Escrevo aqui desde 2008. Os assuntos mudaram junto com os trabalhos, mas o motivo continua o mesmo: compartilhar o que eu aprendo fazendo, e devolver um pouco do que a comunidade me deu.
 
-Este blog trará minhas opniões e pensamentos em orientação a objetos, desenvolvimento e qualidade de software, Mac, Scrum, XP, FDD, testes, resenhas de livros e matérias lidas entre outras coisas que me agradarem.
+## Hoje
 
-É muito importante a troca de conhecimento por isso me digam oque vocês acham&#8230;
+Desde agosto de 2026 sou **Engineering Manager na [GetYourGuide](https://www.getyourguide.com/)**, trabalhando com pricing.
 
-## Se quiser me linkar…
+## Antes
 
-  * About.me: <a title="about.me" href="http://about.me/heliomedeiros" target="_blank">http://about.me/heliomedeiros</a>
-  * Facebook: <a title="Facebook" href="http://www.facebook.com/profile.php?ref=name&id=100000524442145" target="_blank">http://www.facebook.com/profile.php?ref=name&id=100000524442145</a>
-  * Flickr: <a title="Flickr" href="http://www.flickr.com/photos/heliomedeiros/" target="_blank">http://www.flickr.com/photos/heliomedeiros/</a>
-  * LinkedIn: <a title="Linkedin" href="http://www.linkedin.com/in/heliomedeiros" target="_blank">http://www.linkedin.com/in/heliomedeiros</a>
-  * Lattes: <a title="CV Lattes" href="http://lattes.cnpq.br/1212846195611399" target="_blank">http://lattes.cnpq.br/1212846195611399</a>
-  * SlideShare: <a title="slideshare" href="http://www.slideshare.net/heliomedeiros" target="_blank">http://www.slideshare.net/heliomedeiros</a>
-  * Twitter: <a title="Twitter" href="http://twitter.com/helmedeiros" target="_blank">http://twitter.com/helmedeiros</a>
-  * USTREAM: <a href="http://www.ustream.tv/channel/heliomedeiros" target="_blank">http://www.ustream.tv/channel/heliomedeiros</a>
-  * Vimeo: <a title="Vimeo" href="http://www.vimeo.com/heliomedeiros/" target="_blank">http://www.vimeo.com/heliomedeiros/</a>
-  * Youtube: <a title="Youtube" href="http://www.youtube.com/helmed" target="_blank">http://www.youtube.com/helmed</a>
-  * Tumblr: <a title="Tumblr" href="http://heliomedeiros.tumblr.com" target="_blank">http://heliomedeiros.tumblr.com</a>
+- **Omio** (2018–2026). Quase oito anos liderando times de engenharia em pricing, fintech, ancillaries e conversão: plataformas de experimentação, o engine de pricing, e add-ons como cancelamento flexível. Foi lá que eu virei gestor, e é de lá que vem boa parte do que eu escrevi aqui nos últimos anos.
+- **Thoughtworks**. Consultor, trabalhando com times em entrega ágil, testes e design de software. Ainda é como eu penso construção de software.
+- **Porto Alegre**. Dell e RBS, os anos por trás da série [Vida em Porto Alegre](/pt/series/life-in-porto-alegre/).
 
- [1]: /uploads/2008/02/IMG_0379.jpg
+## Sobre o que eu escrevo
+
+- [Engenharia de Pricing](/pt/series/pricing-engineering/): o engine, não a estratégia.
+- [Engenharia com IA](/pt/series/engineering-with-ai/): notas de quem constrói com modelos e agentes no dia a dia.
+- [Liderança Responsiva](/pt/series/responsive-leadership/): o que gerir gente me ensinou.
+- E material mais antigo sobre ágil, design patterns e as palestras que eu dei ao longo dos anos.
+
+Os posts são opiniões minhas, não de nenhum empregador, atual ou passado.
+
+## Em outros lugares
+
+- Site: [heliomedeiros.com](https://heliomedeiros.com/)
+- LinkedIn: [linkedin.com/in/heliomedeiros](https://www.linkedin.com/in/heliomedeiros)
+- GitHub: [github.com/helmedeiros](https://github.com/helmedeiros)
+- Palestras: [SpeakerDeck](https://speakerdeck.com/helmedeiros) e [SlideShare](https://www.slideshare.net/heliomedeiros)
